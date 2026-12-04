@@ -67,7 +67,7 @@ def write_csv(path, fieldnames, rows):
         writer.writerows(rows)
 
 
-def main():
+def main():  # pragma: no cover
     parser = argparse.ArgumentParser(description="Run the reproducible histomorphometry pipeline.")
     parser.add_argument("csv_file")
     parser.add_argument("--outdir", default="analysis_output")
