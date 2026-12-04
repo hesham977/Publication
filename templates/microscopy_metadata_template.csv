@@ -1,0 +1,2 @@
+image_id,sample_id,group,tissue,anatomical_region,stain_marker,microscope,objective,magnification,camera_scanner,pixel_size_um,section_thickness_um,acquisition_date,observer,blinded,analysis_software,software_version,notes
+IMG001,S001,Control,Liver,Left_lobe,H&E,,,,,,,,Observer1,yes,,, 
