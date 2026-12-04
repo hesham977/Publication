@@ -70,7 +70,7 @@ def summarize(collapsed):
         )
 
 
-def main():
+def main():  # pragma: no cover
     parser = argparse.ArgumentParser(
         description=(
             "Collapse repeated measurements within each animal, then summarize "
