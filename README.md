@@ -55,3 +55,24 @@ The repository now includes:
 - structured templates for quantitative morphology workflows.
 
 These resources are designed to support transparent documentation and reproducible quantitative anatomy and histology research. They are educational and methodological resources, not clinical guidance.
+
+
+## Research methodology modules
+
+The toolkit is being expanded as a reproducibility-oriented resource for quantitative anatomy and morphology. Current modules cover:
+
+- experimental-design and ARRIVE 2.0 planning for animal studies;
+- microscopy image-analysis quality control;
+- immunohistochemistry quantification and auditability;
+- electron-microscopy morphometry;
+- design-based stereology principles;
+- biological-replicate-aware statistical analysis;
+- responsible AI use in anatomy and histology research;
+- experiment manifests, microscopy metadata and image-analysis audit logs;
+- synthetic worked examples and executable Python utilities.
+
+See [REFERENCES.md](REFERENCES.md) for methodological references and standards used to guide development.
+
+### Scientific integrity
+
+Example datasets in this repository are explicitly synthetic unless stated otherwise. The project does not fabricate experimental results, replace ethics approval, or substitute generic scripts for study-specific statistical and stereological design. The emphasis is on transparent, auditable and reusable research workflows.
