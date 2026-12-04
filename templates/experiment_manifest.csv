@@ -1,0 +1,2 @@
+study_id,experiment_id,group,biological_unit_id,species_strain,tissue,anatomical_region,section_id,field_id,stain_marker,primary_outcome,randomized,blinded_acquisition,blinded_analysis,inclusion_status,exclusion_reason,raw_data_location,analysis_version,notes
+STUDY001,EXP001,Control,A001,,Liver,Central,S01,F01,H&E,Sinusoidal area fraction,yes,yes,yes,included,,,v0.1,
