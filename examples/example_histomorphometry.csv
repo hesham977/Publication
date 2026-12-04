@@ -1,0 +1,13 @@
+sample_id,group,animal_id,tissue,region,parameter,value,unit,observer,notes
+S001,Control,C01,Liver,Central,Sinusoidal area fraction,18.2,percent,Observer1,synthetic example
+S002,Control,C01,Liver,Central,Sinusoidal area fraction,18.8,percent,Observer1,synthetic example
+S003,Control,C02,Liver,Central,Sinusoidal area fraction,19.1,percent,Observer1,synthetic example
+S004,Control,C02,Liver,Central,Sinusoidal area fraction,18.7,percent,Observer1,synthetic example
+S005,Control,C03,Liver,Central,Sinusoidal area fraction,17.9,percent,Observer1,synthetic example
+S006,Control,C03,Liver,Central,Sinusoidal area fraction,18.5,percent,Observer1,synthetic example
+S007,Treatment,T01,Liver,Central,Sinusoidal area fraction,23.4,percent,Observer1,synthetic example
+S008,Treatment,T01,Liver,Central,Sinusoidal area fraction,22.8,percent,Observer1,synthetic example
+S009,Treatment,T02,Liver,Central,Sinusoidal area fraction,24.1,percent,Observer1,synthetic example
+S010,Treatment,T02,Liver,Central,Sinusoidal area fraction,23.7,percent,Observer1,synthetic example
+S011,Treatment,T03,Liver,Central,Sinusoidal area fraction,22.9,percent,Observer1,synthetic example
+S012,Treatment,T03,Liver,Central,Sinusoidal area fraction,23.3,percent,Observer1,synthetic example
