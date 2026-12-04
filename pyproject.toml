@@ -1,0 +1,38 @@
+[project]
+name = "open-anatomy-research-toolkit"
+version = "0.1.0"
+description = "Open-source reproducibility tools and templates for anatomy, histology, histomorphometry, microscopy, and experimental morphology."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Hesham N. Mustafa" }
+]
+keywords = [
+  "anatomy",
+  "histology",
+  "histomorphometry",
+  "morphometry",
+  "stereology",
+  "microscopy",
+  "reproducible-research"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering"
+]
+
+[project.urls]
+Homepage = "https://github.com/hesham977/Publication"
+Repository = "https://github.com/hesham977/Publication"
+Issues = "https://github.com/hesham977/Publication/issues"
+
+[tool.setuptools]
+py-modules = []
