@@ -1,0 +1,38 @@
+name: Scientific resource proposal
+description: Suggest a new anatomy, histology, morphometry, microscopy, or reproducibility resource.
+title: "[Resource]: "
+labels: ["enhancement", "scientific-resource"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Scientific or educational need
+      description: What problem would this resource solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed resource
+      description: Describe the template, checklist, workflow, example, or tool you propose.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Methodological basis or references
+      description: Provide relevant standards, papers, or accepted methodological principles where applicable.
+  - type: textarea
+    id: validation
+    attributes:
+      label: How should it be validated?
+      description: Explain how users or maintainers could check that it works as intended.
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Research integrity
+      options:
+        - label: I will distinguish synthetic/example data from genuine experimental data.
+          required: true
+        - label: I will not upload identifiable patient data or restricted confidential material.
+          required: true
