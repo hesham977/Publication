@@ -1,78 +1,90 @@
 # Open Anatomy Research Toolkit
 
-An open-source academic toolkit for anatomy, histology, histomorphometry, and experimental morphology research.
+[![Tests](https://github.com/hesham977/Publication/actions/workflows/tests.yml/badge.svg)](https://github.com/hesham977/Publication/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)
 
-## Purpose
+An open-source, reproducibility-oriented toolkit for **anatomy, histology, histomorphometry, stereology, microscopy and experimental morphology**.
 
-This project provides practical, reusable resources for researchers, educators, and trainees working in anatomy and related biomedical sciences. The goal is to make common research workflows easier to document, reproduce, and share.
+## Why this project exists
 
-## What this repository includes
+Quantitative morphology often involves repeated work that is difficult to audit later: defining sampling rules, recording microscopy metadata, separating biological from technical replication, documenting image-processing decisions, and turning measurements into reproducible summaries. This project collects practical templates, checklists and small tested utilities to make those workflows easier to document, reproduce and share.
 
-- Histomorphometry data templates
-- Study-planning and reporting checklists
-- Reproducible analysis examples
-- Research-data organization guidance
-- Open templates for anatomy and histology projects
-- Small utilities for quantitative morphology workflows
+## Quick start
 
-## Intended users
+Clone or download the repository, then run the synthetic worked example with Python 3:
 
-- Anatomy and histology researchers
-- Medical and biomedical educators
-- Graduate students
-- Experimental morphology laboratories
-- Researchers performing quantitative histological analysis
+```bash
+python tools/analyze_histomorphometry.py examples/example_histomorphometry.csv --animal-table
+```
 
-## Project status
+Run the test suite:
 
-This project is under active development. Contributions, corrections, suggestions, and new reusable templates are welcome.
+```bash
+python -m unittest discover -s tests -v
+```
 
-## Contributing
-
-Please see [CONTRIBUTING.md](CONTRIBUTING.md). Contributions can include code, templates, documentation, reproducible examples, or improvements to existing research workflows.
-
-## License
-
-Released under the MIT License. See [LICENSE](LICENSE).
-
-## Maintainer
-
-Prof. Dr. Hesham N. Mustafa  
-GitHub: [@hesham977](https://github.com/hesham977)
-
-## Disclaimer
-
-This repository is intended for research and educational use. It does not provide medical diagnosis or patient-specific clinical advice.
-
+The analyzer deliberately collapses repeated measurements within each animal before group summaries so microscope fields are not silently treated as independent biological replicates.
 
 ## Scientific resources
 
-The repository now includes:
-- a microscopy image-analysis and reproducibility checklist;
-- practical principles for design-based stereology;
-- a microscopy metadata template;
-- a histomorphometry data dictionary;
-- structured templates for quantitative morphology workflows.
+### Quantitative morphology and microscopy
+- [Histomorphometry workflow](docs/histomorphometry_workflow.md)
+- [Microscopy image-analysis checklist](docs/microscopy_image_analysis_checklist.md)
+- [Design-based stereology principles](docs/stereology_principles.md)
+- [Immunohistochemistry quantification framework](docs/immunohistochemistry_quantification.md)
+- [Electron microscopy morphometry checklist](docs/electron_microscopy_morphometry.md)
+- [Statistical analysis principles](docs/statistical_analysis_principles.md)
 
-These resources are designed to support transparent documentation and reproducible quantitative anatomy and histology research. They are educational and methodological resources, not clinical guidance.
+### Experimental design and research integrity
+- [ARRIVE 2.0 planning checklist](docs/experimental_design_arrive2_checklist.md)
+- [Responsible AI use in anatomy and histology research](docs/ai_in_anatomy_research.md)
+- [Scientific references and standards](REFERENCES.md)
+- [Security and research data-safety policy](SECURITY.md)
 
+### Reusable templates
+- [Histomorphometry data template](templates/histomorphometry_data_template.csv)
+- [Microscopy metadata template](templates/microscopy_metadata_template.csv)
+- [Experiment manifest](templates/experiment_manifest.csv)
+- [Image-analysis audit log](templates/image_analysis_audit_log.csv)
+- [Data dictionary](templates/data_dictionary.md)
 
-## Research methodology modules
+## Executable tools
 
-The toolkit is being expanded as a reproducibility-oriented resource for quantitative anatomy and morphology. Current modules cover:
+- `tools/analyze_histomorphometry.py` — biological-replicate-aware descriptive analysis.
+- `tools/summarize_measurements.py` — lightweight measurement summaries.
+- `tests/` — unit tests executed automatically by GitHub Actions.
+- `examples/` — clearly labelled synthetic demonstration data and usage instructions.
 
-- experimental-design and ARRIVE 2.0 planning for animal studies;
-- microscopy image-analysis quality control;
-- immunohistochemistry quantification and auditability;
-- electron-microscopy morphometry;
-- design-based stereology principles;
-- biological-replicate-aware statistical analysis;
-- responsible AI use in anatomy and histology research;
-- experiment manifests, microscopy metadata and image-analysis audit logs;
-- synthetic worked examples and executable Python utilities.
+The current CI matrix tests supported code on Python 3.10, 3.11, 3.12 and 3.13.
 
-See [REFERENCES.md](REFERENCES.md) for methodological references and standards used to guide development.
+## Contributing
 
-### Scientific integrity
+Contributions are welcome from anatomists, histologists, morphologists, biomedical researchers, educators, students and developers. You do **not** need to be a programmer to contribute: methodological corrections, documentation, validation examples, templates and reproducibility improvements are valuable.
 
-Example datasets in this repository are explicitly synthetic unless stated otherwise. The project does not fabricate experimental results, replace ethics approval, or substitute generic scripts for study-specific statistical and stereological design. The emphasis is on transparent, auditable and reusable research workflows.
+Start with [CONTRIBUTING.md](CONTRIBUTING.md). GitHub issue forms are available for bug reports and scientific-resource proposals, and pull requests include a research-integrity checklist.
+
+See the [project roadmap](ROADMAP.md) for planned development.
+
+## Scientific integrity
+
+Example datasets are explicitly synthetic unless stated otherwise. The project does not fabricate experimental results, replace ethics approval, or substitute generic scripts for study-specific statistical, stereological or methodological expertise. Raw observations, biological sampling structure, exclusions and analysis decisions should remain auditable.
+
+## Citation
+
+Citation metadata are provided in [CITATION.cff](CITATION.cff). If the toolkit contributes materially to published work, please cite the repository and the original methodological sources relevant to the workflow used.
+
+## Maintainer
+
+**Prof. Dr. Hesham N. Mustafa**  
+Professor of Clinical Anatomy  
+GitHub: [@hesham977](https://github.com/hesham977)  
+ORCID: [0000-0003-1188-2187](https://orcid.org/0000-0003-1188-2187)
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Disclaimer
+
+This repository is for research and educational use. It is not validated clinical software and does not provide medical diagnosis or patient-specific clinical advice.
