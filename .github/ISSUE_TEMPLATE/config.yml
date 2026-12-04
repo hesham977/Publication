@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Scientific discussion
+    url: https://github.com/hesham977/Publication/discussions
+    about: Use GitHub Discussions for broader methodological questions when available.
