@@ -1,0 +1,3 @@
+sample_id,group,animal_id,tissue,region,parameter,value,unit,observer,notes
+S001,Control,A01,Liver,Central vein area,Area,0.0,um2,Observer1,
+S002,Treatment,A02,Liver,Central vein area,Area,0.0,um2,Observer1,
