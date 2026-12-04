@@ -1,0 +1,10 @@
+# Default maintainer review
+* @hesham977
+
+# Scientific methods and documentation
+/docs/ @hesham977
+/templates/ @hesham977
+
+# Executable tools and tests
+/tools/ @hesham977
+/tests/ @hesham977
