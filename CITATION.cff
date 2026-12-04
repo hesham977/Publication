@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite the repository."
+title: "Open Anatomy Research Toolkit"
+type: software
+authors:
+  - family-names: "Mustafa"
+    given-names: "Hesham N."
+    orcid: "https://orcid.org/0000-0003-1188-2187"
+repository-code: "https://github.com/hesham977/Publication"
+license: MIT
