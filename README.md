@@ -43,3 +43,15 @@ GitHub: [@hesham977](https://github.com/hesham977)
 ## Disclaimer
 
 This repository is intended for research and educational use. It does not provide medical diagnosis or patient-specific clinical advice.
+
+
+## Scientific resources
+
+The repository now includes:
+- a microscopy image-analysis and reproducibility checklist;
+- practical principles for design-based stereology;
+- a microscopy metadata template;
+- a histomorphometry data dictionary;
+- structured templates for quantitative morphology workflows.
+
+These resources are designed to support transparent documentation and reproducible quantitative anatomy and histology research. They are educational and methodological resources, not clinical guidance.
