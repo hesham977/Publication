@@ -1,0 +1,2 @@
+timestamp,image_id,operator,software,software_version,operation,parameter,value,reason,input_file,output_file,notes
+,IMG001,Observer1,Fiji,,threshold,method,Otsu,segmentation,,,example row
